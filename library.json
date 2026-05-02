@@ -1,0 +1,19 @@
+{
+  "name": "LDR",
+  "version": "1.0.0",
+  "description": "Arduino/ESP8266 header-only library for LDR (Light Dependent Resistor) calibration using log-log regression",
+  "keywords": "ldr, light, sensor, calibration, photoresistor, lux, esp8266, arduino",
+  "authors": [
+    {
+      "name": "Olivier Fournet",
+      "email": "olivier.fournet@free.fr"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Fo170/LDR.git"
+  },
+  "homepage": "https://github.com/Fo170/LDR",
+  "frameworks": "arduino",
+  "platforms": "esp8266, esp32, avr, stm32"
+}
