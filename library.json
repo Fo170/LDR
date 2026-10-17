@@ -1,6 +1,6 @@
 {
   "name": "LDR",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Arduino/ESP8266 header-only library for LDR (Light Dependent Resistor) calibration using log-log regression",
   "keywords": "ldr, light, sensor, calibration, photoresistor, lux, esp8266, arduino",
   "authors": [
