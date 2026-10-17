@@ -5,14 +5,16 @@
   "keywords": "ldr, light, sensor, calibration, photoresistor, lux, esp8266, arduino",
   "authors": [
     {
-      "name": "Olivier Fournet",
-      "email": "olivier.fournet@free.fr"
+      "name": "Olivier FOURNET",
+      "email": "olivier.fournet@free.fr",
+      "url": "https://github.com/Fo170"
     }
   ],
   "repository": {
     "type": "git",
     "url": "https://github.com/Fo170/LDR.git"
   },
+  "license": "GPL-3.0-only",
   "homepage": "https://github.com/Fo170/LDR",
   "frameworks": "arduino",
   "platforms": "esp8266, esp32, avr, stm32"

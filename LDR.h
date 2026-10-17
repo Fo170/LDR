@@ -1,6 +1,9 @@
 #ifndef LDR_H
 #define LDR_H
 
+
+// Version de la librairie (source UNIQUE — agrégée par liste_lib.h)
+#define __LDR_H_VERSION__ "1.0.0"
 #include <math.h>
 #include <stdint.h>
 
